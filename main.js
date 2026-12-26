@@ -10,7 +10,7 @@ const CARD = Object.freeze({
   maxTextWidth: 1080,
   fontFamily: "Moul",
   textColor: "#fff000",
-  outlineColor: "#ffffff",
+  outlineColor: "#000000",
   outlineWidth: 7,
   filename: "Card.png"
 });
